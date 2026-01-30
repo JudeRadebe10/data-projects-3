@@ -1,0 +1,45 @@
+
+rename_map:
+  CustomerID: customer_id
+  EmailAddress: email
+  SignupDate: signup_date
+  City: city
+  Age: age
+  Country: country
+
+dtypes:
+  customer_id: Int64
+  email: string
+  signup_date: datetime
+  city: string
+  country: string
+  age: float
+
+required_columns: [customer_id]
+
+standardize:
+  strip_whitespace: [email, city]
+  lowercase: [email]
+  titlecase: [city]
+
+nulls:
+  fillna:
+    city: Unknown
+    country: Unknown
+  drop_rows_if_null_any_of: [customer_id]
+
+dedupe:
+  subset: [customer_id, email]
+  keep: last
+
+dates:
+  parse:
+    signup_date: ["%Y-%m-%d", "%d/%m/%Y"]
+
+numbers:
+  clip:
+    age: {min: 0, max: 120}
+
+validate:
+  allowed_sets:
+    country: ["ZA", "NG", "KE", "UK", "US", "Unknown"]

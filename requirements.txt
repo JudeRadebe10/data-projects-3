@@ -1,0 +1,6 @@
+pandas
+    requests
+    pyyaml
+    pyarrow
+    sqlalchemy
+    openpyxl

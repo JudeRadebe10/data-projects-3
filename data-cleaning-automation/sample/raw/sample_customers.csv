@@ -1,0 +1,6 @@
+CustomerID,EmailAddress,SignupDate,City,Age,Country
+1, Senza@example.COM ,2024-05-01, johannesburg ,29,ZA
+2,Akhona@example.com,01/06/2024,CAPE TOWN,34,ZA
+2,Samuel@example.com,01/06/2024,CAPE TOWN,34,ZA
+,charlie@example.com,2024-07-15,Pretoria,,ZA
+4, Jude@example.com ,2024-08-20,,25,

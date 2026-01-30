@@ -1,0 +1,19 @@
+{
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "name": "Alice",
+        "email": "alice@example.com",
+        "updated_at": "2025-12-31T12:00:00Z"
+      },
+      {
+        "id": 2,
+        "name": "Bob",
+        "email": "bob@example.com",
+        "updated_at": "2026-01-05T08:30:00Z"
+      }
+    ]
+  },
+  "next": null
+}
